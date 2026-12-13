@@ -1,0 +1,22 @@
+{
+  "multifocus_gray": {
+    "title": "Multi-focus (grayscale, simulated)",
+    "ground_truth": true,
+    "note": "Left/right complementary Gaussian blur of a sharp photo."
+  },
+  "multifocus_color": {
+    "title": "Multi-focus (colour, simulated)",
+    "ground_truth": true,
+    "note": "Diagonal complementary blur of a colour photo."
+  },
+  "multiexposure": {
+    "title": "Multi-exposure (colour, simulated)",
+    "ground_truth": true,
+    "note": "Under-exposed (x0.35) and over-exposed (x2.2, clipped) versions of one photo."
+  },
+  "misaligned_gray": {
+    "title": "Misaligned pair (grayscale, simulated)",
+    "ground_truth": true,
+    "note": "B is shifted by (7,-5) px and rotated 1.5 deg: use it to see alignment detection."
+  }
+}

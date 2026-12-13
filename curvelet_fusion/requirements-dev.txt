@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8
+scikit-image>=0.22   # tests (SSIM cross-check) and scripts/make_samples.py only

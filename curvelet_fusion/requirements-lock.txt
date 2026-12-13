@@ -1,0 +1,10 @@
+# Exact versions the full test suite was run against (Python 3.12.3, Linux). Use: pip install -r requirements-lock.txt
+curvelets==1.4
+matplotlib==3.11.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pandas==3.1.2
+pytest==9.2.0
+scikit-image==0.26.0
+scipy==1.18.1
+streamlit==1.68.0
